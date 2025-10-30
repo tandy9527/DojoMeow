@@ -1,0 +1,228 @@
+2025-10-15 20:21:06	INFO	server/server.go:92      	=========================================================================
+2025-10-15 20:21:06	INFO	server/server.go:93      	 GAME STARTED | ID: FortuneCat | TIME: 2025-10-15 20:21:06
+2025-10-15 20:21:06	INFO	server/server.go:94      	=========================================================================
+2025-10-15 20:21:06	INFO	cache/redis.go:48        	Redis[db0] Connection successful
+2025-10-15 20:21:06	INFO	cache/redis.go:48        	Redis[db1] Connection successful
+2025-10-15 20:21:06	INFO	cache/redis.go:48        	Redis[db2] Connection successful
+2025-10-15 20:21:06	INFO	cache/redis.go:48        	Redis[db8] Connection successful
+2025-10-15 20:21:06	INFO	game/game_info_base.go:45	[gameinfo] load successful
+2025-10-15 20:21:06	INFO	server/server.go:28      	start server Game: FortuneCat , port: 8080，router:
+2025-10-15 20:22:37	INFO	server/server.go:64      	shutdown signal received:interrupt
+2025-10-15 20:22:37	INFO	server/server.go:74      	cleaup
+2025-10-15 20:22:37	INFO	cache/redis.go:60        	Redis[db0] Closed
+2025-10-15 20:22:37	INFO	cache/redis.go:60        	Redis[db1] Closed
+2025-10-15 20:22:37	INFO	cache/redis.go:60        	Redis[db2] Closed
+2025-10-15 20:22:37	INFO	cache/redis.go:60        	Redis[db8] Closed
+2025-10-15 20:22:37	INFO	core/connection.go:104   	closing connection uid :100001
+2025-10-15 20:22:37	INFO	server/server.go:99      	=========================================================================
+2025-10-15 20:22:37	INFO	server/server.go:100     	 GAME EXITED | ID: FortuneCat | TIME: 2025-10-15 20:22:37
+2025-10-15 20:22:37	INFO	server/server.go:101     	=========================================================================
+2025-10-15 20:22:40	INFO	server/server.go:92      	=========================================================================
+2025-10-15 20:22:40	INFO	server/server.go:93      	 GAME STARTED | ID: FortuneCat | TIME: 2025-10-15 20:22:40
+2025-10-15 20:22:40	INFO	server/server.go:94      	=========================================================================
+2025-10-15 20:22:40	INFO	cache/redis.go:48        	Redis[db0] Connection successful
+2025-10-15 20:22:40	INFO	cache/redis.go:48        	Redis[db1] Connection successful
+2025-10-15 20:22:40	INFO	cache/redis.go:48        	Redis[db2] Connection successful
+2025-10-15 20:22:40	INFO	cache/redis.go:48        	Redis[db8] Connection successful
+2025-10-15 20:22:40	INFO	game/game_info_base.go:45	[gameinfo] load successful
+2025-10-15 20:22:40	INFO	server/server.go:28      	start server Game: FortuneCat , port: 8080，router:
+2025-10-15 20:23:48	INFO	server/server.go:64      	shutdown signal received:interrupt
+2025-10-15 20:23:48	INFO	server/server.go:74      	cleaup
+2025-10-15 20:23:48	INFO	cache/redis.go:60        	Redis[db0] Closed
+2025-10-15 20:23:48	INFO	cache/redis.go:60        	Redis[db1] Closed
+2025-10-15 20:23:48	INFO	cache/redis.go:60        	Redis[db2] Closed
+2025-10-15 20:23:48	INFO	cache/redis.go:60        	Redis[db8] Closed
+2025-10-15 20:23:48	INFO	core/connection.go:104   	closing connection uid :100001
+2025-10-15 20:23:48	INFO	server/server.go:99      	=========================================================================
+2025-10-15 20:23:48	INFO	server/server.go:100     	 GAME EXITED | ID: FortuneCat | TIME: 2025-10-15 20:23:48
+2025-10-15 20:23:48	INFO	server/server.go:101     	=========================================================================
+2025-10-15 20:23:52	INFO	server/server.go:92      	=========================================================================
+2025-10-15 20:23:52	INFO	server/server.go:93      	 GAME STARTED | ID: FortuneCat | TIME: 2025-10-15 20:23:52
+2025-10-15 20:23:52	INFO	server/server.go:94      	=========================================================================
+2025-10-15 20:23:52	INFO	cache/redis.go:48        	Redis[db1] Connection successful
+2025-10-15 20:23:52	INFO	cache/redis.go:48        	Redis[db2] Connection successful
+2025-10-15 20:23:52	INFO	cache/redis.go:48        	Redis[db8] Connection successful
+2025-10-15 20:23:52	INFO	cache/redis.go:48        	Redis[db0] Connection successful
+2025-10-15 20:23:52	INFO	game/game_info_base.go:45	[gameinfo] load successful
+2025-10-15 20:23:52	INFO	server/server.go:28      	start server Game: FortuneCat , port: 8080，router:
+2025-10-15 20:25:17	INFO	server/server.go:64      	shutdown signal received:interrupt
+2025-10-15 20:25:17	INFO	server/server.go:74      	cleaup
+2025-10-15 20:25:17	INFO	cache/redis.go:60        	Redis[db2] Closed
+2025-10-15 20:25:17	INFO	cache/redis.go:60        	Redis[db8] Closed
+2025-10-15 20:25:17	INFO	cache/redis.go:60        	Redis[db0] Closed
+2025-10-15 20:25:17	INFO	cache/redis.go:60        	Redis[db1] Closed
+2025-10-15 20:25:17	INFO	core/connection.go:104   	closing connection uid :100001
+2025-10-15 20:25:17	INFO	server/server.go:99      	=========================================================================
+2025-10-15 20:25:17	INFO	server/server.go:100     	 GAME EXITED | ID: FortuneCat | TIME: 2025-10-15 20:25:17
+2025-10-15 20:25:17	INFO	server/server.go:101     	=========================================================================
+2025-10-15 20:25:20	INFO	server/server.go:92      	=========================================================================
+2025-10-15 20:25:20	INFO	server/server.go:93      	 GAME STARTED | ID: FortuneCat | TIME: 2025-10-15 20:25:20
+2025-10-15 20:25:20	INFO	server/server.go:94      	=========================================================================
+2025-10-15 20:25:20	INFO	cache/redis.go:48        	Redis[db0] Connection successful
+2025-10-15 20:25:20	INFO	cache/redis.go:48        	Redis[db1] Connection successful
+2025-10-15 20:25:20	INFO	cache/redis.go:48        	Redis[db2] Connection successful
+2025-10-15 20:25:20	INFO	cache/redis.go:48        	Redis[db8] Connection successful
+2025-10-15 20:25:20	INFO	game/game_info_base.go:45	[gameinfo] load successful
+2025-10-15 20:25:20	INFO	server/server.go:28      	start server Game: FortuneCat , port: 8080，router:
+2025-10-15 20:36:43	INFO	server/server.go:64      	shutdown signal received:interrupt
+2025-10-15 20:36:43	INFO	server/server.go:74      	cleaup
+2025-10-15 20:36:43	INFO	cache/redis.go:60        	Redis[db2] Closed
+2025-10-15 20:36:43	INFO	cache/redis.go:60        	Redis[db8] Closed
+2025-10-15 20:36:43	INFO	cache/redis.go:60        	Redis[db0] Closed
+2025-10-15 20:36:43	INFO	cache/redis.go:60        	Redis[db1] Closed
+2025-10-15 20:36:43	INFO	core/connection.go:104   	closing connection uid :100001
+2025-10-15 20:36:43	INFO	server/server.go:99      	=========================================================================
+2025-10-15 20:36:43	INFO	server/server.go:100     	 GAME EXITED | ID: FortuneCat | TIME: 2025-10-15 20:36:43
+2025-10-15 20:36:43	INFO	server/server.go:101     	=========================================================================
+2025-10-15 20:36:48	INFO	server/server.go:92      	=========================================================================
+2025-10-15 20:36:48	INFO	server/server.go:93      	 GAME STARTED | ID: FortuneCat | TIME: 2025-10-15 20:36:48
+2025-10-15 20:36:48	INFO	server/server.go:94      	=========================================================================
+2025-10-15 20:36:48	INFO	cache/redis.go:48        	Redis[db1] Connection successful
+2025-10-15 20:36:48	INFO	cache/redis.go:48        	Redis[db2] Connection successful
+2025-10-15 20:36:48	INFO	cache/redis.go:48        	Redis[db8] Connection successful
+2025-10-15 20:36:48	INFO	cache/redis.go:48        	Redis[db0] Connection successful
+2025-10-15 20:36:48	INFO	game/game_info_base.go:45	[gameinfo] load successful
+2025-10-15 20:36:48	INFO	server/server.go:28      	start server Game: FortuneCat , port: 8080，router:
+2025-10-15 20:42:52	INFO	core/connection.go:104   	closing connection uid :100001
+2025-10-15 21:09:57	INFO	server/server.go:64      	shutdown signal received:terminated
+2025-10-15 21:09:57	INFO	server/server.go:74      	cleaup
+2025-10-15 21:09:57	INFO	cache/redis.go:60        	Redis[db0] Closed
+2025-10-15 21:09:57	INFO	cache/redis.go:60        	Redis[db1] Closed
+2025-10-15 21:09:57	INFO	cache/redis.go:60        	Redis[db2] Closed
+2025-10-15 21:09:57	INFO	cache/redis.go:60        	Redis[db8] Closed
+2025-10-15 21:09:57	INFO	server/server.go:99      	=========================================================================
+2025-10-15 21:09:57	INFO	server/server.go:100     	 GAME EXITED | ID: FortuneCat | TIME: 2025-10-15 21:09:57
+2025-10-15 21:09:57	INFO	server/server.go:101     	=========================================================================
+2025-10-16 09:49:30	INFO	server/server.go:92      	=========================================================================
+2025-10-16 09:49:30	INFO	server/server.go:93      	 GAME STARTED | ID: FortuneCat | TIME: 2025-10-16 09:49:30
+2025-10-16 09:49:30	INFO	server/server.go:94      	=========================================================================
+2025-10-16 09:49:30	INFO	cache/redis.go:48        	Redis[db0] Connection successful
+2025-10-16 09:49:30	INFO	cache/redis.go:48        	Redis[db1] Connection successful
+2025-10-16 09:49:30	INFO	cache/redis.go:48        	Redis[db2] Connection successful
+2025-10-16 09:49:30	INFO	cache/redis.go:48        	Redis[db8] Connection successful
+2025-10-16 09:49:30	INFO	game/game_info_base.go:45	[gameinfo] load successful
+2025-10-16 09:49:30	INFO	server/server.go:28      	start server Game: FortuneCat , port: 8080，router:
+2025-10-16 10:30:25	INFO	server/server.go:64      	shutdown signal received:interrupt
+2025-10-16 10:30:25	INFO	server/server.go:74      	cleaup
+2025-10-16 10:30:25	INFO	cache/redis.go:60        	Redis[db8] Closed
+2025-10-16 10:30:25	INFO	cache/redis.go:60        	Redis[db0] Closed
+2025-10-16 10:30:25	INFO	cache/redis.go:60        	Redis[db1] Closed
+2025-10-16 10:30:25	INFO	cache/redis.go:60        	Redis[db2] Closed
+2025-10-16 10:30:25	INFO	core/connection.go:104   	closing connection uid :100001
+2025-10-16 10:30:25	INFO	server/server.go:99      	=========================================================================
+2025-10-16 10:30:25	INFO	server/server.go:100     	 GAME EXITED | ID: FortuneCat | TIME: 2025-10-16 10:30:25
+2025-10-16 10:30:25	INFO	server/server.go:101     	=========================================================================
+2025-10-16 10:35:41	INFO	server/server.go:92      	=========================================================================
+2025-10-16 10:35:41	INFO	server/server.go:93      	 GAME STARTED | ID: FortuneCat | TIME: 2025-10-16 10:35:41
+2025-10-16 10:35:41	INFO	server/server.go:94      	=========================================================================
+2025-10-16 10:35:41	INFO	cache/redis.go:48        	Redis[db0] Connection successful
+2025-10-16 10:35:41	INFO	cache/redis.go:48        	Redis[db1] Connection successful
+2025-10-16 10:35:41	INFO	cache/redis.go:48        	Redis[db2] Connection successful
+2025-10-16 10:35:41	INFO	cache/redis.go:48        	Redis[db8] Connection successful
+2025-10-16 10:35:41	INFO	game/game_info_base.go:45	[gameinfo] load successful
+2025-10-16 10:35:41	INFO	server/server.go:28      	start server Game: FortuneCat , port: 8080，router:
+2025-10-16 10:35:51	ERROR	router/router.go:108     	cmd:spin user:0 not found
+2025-10-16 10:36:04	INFO	router/router.go:116     	req -> cmd:spin uid:100001,data:map[token:100001]
+2025-10-16 10:36:04	INFO	router/router.go:126     	resp <-cmd:spin uid:100001,data:map[bonusWin:0 payline_wins:[] reel_symbols:[[15 15 13] [12 10 17 17] [14 15 15]] totalPaylineWin:0]
+2025-10-16 11:05:48	INFO	server/server.go:64      	shutdown signal received:interrupt
+2025-10-16 11:05:48	INFO	server/server.go:74      	cleaup
+2025-10-16 11:05:48	INFO	cache/redis.go:60        	Redis[db2] Closed
+2025-10-16 11:05:48	INFO	cache/redis.go:60        	Redis[db8] Closed
+2025-10-16 11:05:48	INFO	cache/redis.go:60        	Redis[db0] Closed
+2025-10-16 11:05:48	INFO	cache/redis.go:60        	Redis[db1] Closed
+2025-10-16 11:05:48	INFO	core/connection.go:104   	closing connection uid :100001
+2025-10-16 11:05:48	INFO	server/server.go:99      	=========================================================================
+2025-10-16 11:05:48	INFO	server/server.go:100     	 GAME EXITED | ID: FortuneCat | TIME: 2025-10-16 11:05:48
+2025-10-16 11:05:48	INFO	server/server.go:101     	=========================================================================
+2025-10-16 11:05:58	INFO	server/server.go:92      	=========================================================================
+2025-10-16 11:05:58	INFO	server/server.go:93      	 GAME STARTED | ID: FortuneCat | TIME: 2025-10-16 11:05:58
+2025-10-16 11:05:58	INFO	server/server.go:94      	=========================================================================
+2025-10-16 11:05:58	INFO	cache/redis.go:48        	Redis[db0] Connection successful
+2025-10-16 11:05:58	INFO	cache/redis.go:48        	Redis[db1] Connection successful
+2025-10-16 11:05:58	INFO	cache/redis.go:48        	Redis[db2] Connection successful
+2025-10-16 11:05:58	INFO	cache/redis.go:48        	Redis[db8] Connection successful
+2025-10-16 11:05:58	INFO	game/game_info_base.go:45	[gameinfo] load successful
+2025-10-16 11:05:58	INFO	server/server.go:28      	start server Game: FortuneCat , port: 8080，router:
+2025-10-16 11:29:12	INFO	router/router.go:117     	req -> cmd:spin uid:100001,data:map[token:100001]
+2025-10-16 11:29:12	INFO	router/router.go:127     	resp <- cmd:[spin][0]ms, uid:[100001],data:{map[bonusWin:0 payline_wins:[map[count:3 payline_index:1 symbol:13 win_amount:5] map[count:3 payline_index:2 symbol:13 win_amount:5] map[count:3 payline_index:3 symbol:13 win_amount:5] map[count:3 payline_index:4 symbol:13 win_amount:5]] pre_reel:[1 1 0] reel_symbols:[[13 13 13] [15 13 14 15] [13 13 13]] totalPaylineWin:20]}
+2025-10-16 11:32:03	INFO	server/server.go:64      	shutdown signal received:interrupt
+2025-10-16 11:32:03	INFO	server/server.go:74      	cleaup
+2025-10-16 11:32:03	INFO	cache/redis.go:60        	Redis[db0] Closed
+2025-10-16 11:32:03	INFO	cache/redis.go:60        	Redis[db1] Closed
+2025-10-16 11:32:03	INFO	cache/redis.go:60        	Redis[db2] Closed
+2025-10-16 11:32:03	INFO	cache/redis.go:60        	Redis[db8] Closed
+2025-10-16 11:32:03	INFO	core/connection.go:104   	closing connection uid :100001
+2025-10-16 11:32:03	INFO	server/server.go:99      	=========================================================================
+2025-10-16 11:32:03	INFO	server/server.go:100     	 GAME EXITED | ID: FortuneCat | TIME: 2025-10-16 11:32:03
+2025-10-16 11:32:03	INFO	server/server.go:101     	=========================================================================
+2025-10-16 11:32:06	INFO	server/server.go:92      	=========================================================================
+2025-10-16 11:32:06	INFO	server/server.go:93      	 GAME STARTED | ID: FortuneCat | TIME: 2025-10-16 11:32:06
+2025-10-16 11:32:06	INFO	server/server.go:94      	=========================================================================
+2025-10-16 11:32:06	INFO	cache/redis.go:48        	Redis[db0] Connection successful
+2025-10-16 11:32:06	INFO	cache/redis.go:48        	Redis[db1] Connection successful
+2025-10-16 11:32:06	INFO	cache/redis.go:48        	Redis[db2] Connection successful
+2025-10-16 11:32:06	INFO	cache/redis.go:48        	Redis[db8] Connection successful
+2025-10-16 11:32:06	INFO	game/game_info_base.go:45	[gameinfo] load successful
+2025-10-16 11:32:06	INFO	server/server.go:28      	start server Game: FortuneCat , port: 8080，router:
+2025-10-16 11:32:13	ERROR	router/router.go:109     	cmd:spin user:0 not found
+2025-10-16 11:32:16	ERROR	router/router.go:109     	cmd:spin user:0 not found
+2025-10-16 11:32:16	ERROR	router/router.go:109     	cmd:spin user:0 not found
+2025-10-16 11:32:16	ERROR	router/router.go:109     	cmd:spin user:0 not found
+2025-10-16 11:32:17	ERROR	router/router.go:109     	cmd:spin user:0 not found
+2025-10-16 11:32:17	ERROR	router/router.go:109     	cmd:spin user:0 not found
+2025-10-16 11:32:33	INFO	router/router.go:117     	req -> cmd:spin uid:100001,data:map[token:100001]
+2025-10-16 11:32:54	INFO	server/server.go:64      	shutdown signal received:interrupt
+2025-10-16 11:32:54	INFO	server/server.go:74      	cleaup
+2025-10-16 11:32:54	INFO	cache/redis.go:60        	Redis[db1] Closed
+2025-10-16 11:32:54	INFO	cache/redis.go:60        	Redis[db2] Closed
+2025-10-16 11:32:54	INFO	cache/redis.go:60        	Redis[db8] Closed
+2025-10-16 11:32:54	INFO	cache/redis.go:60        	Redis[db0] Closed
+2025-10-16 11:32:54	INFO	core/connection.go:104   	closing connection uid :100001
+2025-10-16 11:32:54	INFO	server/server.go:99      	=========================================================================
+2025-10-16 11:32:54	INFO	server/server.go:100     	 GAME EXITED | ID: FortuneCat | TIME: 2025-10-16 11:32:54
+2025-10-16 11:32:54	INFO	server/server.go:101     	=========================================================================
+2025-10-16 11:32:57	INFO	server/server.go:92      	=========================================================================
+2025-10-16 11:32:57	INFO	server/server.go:93      	 GAME STARTED | ID: FortuneCat | TIME: 2025-10-16 11:32:57
+2025-10-16 11:32:57	INFO	server/server.go:94      	=========================================================================
+2025-10-16 11:32:57	INFO	cache/redis.go:48        	Redis[db0] Connection successful
+2025-10-16 11:32:57	INFO	cache/redis.go:48        	Redis[db1] Connection successful
+2025-10-16 11:32:57	INFO	cache/redis.go:48        	Redis[db2] Connection successful
+2025-10-16 11:32:57	INFO	cache/redis.go:48        	Redis[db8] Connection successful
+2025-10-16 11:32:57	INFO	game/game_info_base.go:45	[gameinfo] load successful
+2025-10-16 11:32:57	INFO	server/server.go:28      	start server Game: FortuneCat , port: 8080，router:
+2025-10-16 11:33:08	INFO	router/router.go:117     	req -> cmd:spin uid:100001,data:map[token:100001]
+2025-10-16 11:33:10	INFO	router/router.go:127     	resp <- cmd:[spin][2000]ms, uid:[100001],data:{map[bonusWin:0 payline_wins:[] reel_symbols:[[15 13 15] [12 13 15 16] [17 17 12]] totalPaylineWin:0]}
+2025-10-16 11:41:38	INFO	server/server.go:64      	shutdown signal received:interrupt
+2025-10-16 11:41:38	INFO	server/server.go:74      	cleaup
+2025-10-16 11:41:38	INFO	cache/redis.go:60        	Redis[db0] Closed
+2025-10-16 11:41:38	INFO	cache/redis.go:60        	Redis[db1] Closed
+2025-10-16 11:41:38	INFO	cache/redis.go:60        	Redis[db2] Closed
+2025-10-16 11:41:38	INFO	cache/redis.go:60        	Redis[db8] Closed
+2025-10-16 11:41:38	INFO	core/connection.go:104   	closing connection uid :100001
+2025-10-16 11:41:38	INFO	server/server.go:99      	=========================================================================
+2025-10-16 11:41:38	INFO	server/server.go:100     	 GAME EXITED | ID: FortuneCat | TIME: 2025-10-16 11:41:38
+2025-10-16 11:41:38	INFO	server/server.go:101     	=========================================================================
+2025-10-16 11:41:54	INFO	server/server.go:92      	=========================================================================
+2025-10-16 11:41:54	INFO	server/server.go:93      	 GAME STARTED | ID: FortuneCat | TIME: 2025-10-16 11:41:54
+2025-10-16 11:41:54	INFO	server/server.go:94      	=========================================================================
+2025-10-16 11:41:54	INFO	cache/redis.go:48        	Redis[db0] Connection successful
+2025-10-16 11:41:54	INFO	cache/redis.go:48        	Redis[db1] Connection successful
+2025-10-16 11:41:54	INFO	cache/redis.go:48        	Redis[db2] Connection successful
+2025-10-16 11:41:54	INFO	cache/redis.go:48        	Redis[db8] Connection successful
+2025-10-16 11:41:54	INFO	game/game_info_base.go:45	[gameinfo] load successful
+2025-10-16 11:41:54	INFO	server/server.go:28      	start server Game: FortuneCat , port: 8080，router:
+2025-10-16 11:42:04	ERROR	router/router.go:109     	cmd:spin user:0 not found
+2025-10-16 11:42:16	INFO	router/router.go:117     	req -> cmd:[spin] uid:[100001],data:{map[token:100001]}
+2025-10-16 11:42:19	ERROR	router/router.go:122     	resp <- cmd:[spin] timeout:[3000]ms
+2025-10-16 11:46:36	INFO	router/router.go:117     	req -> cmd:[spin] uid:[100001],data:{map[token:100001]}
+2025-10-16 11:46:39	ERROR	router/router.go:122     	resp <- cmd:[spin] timeout:[3000]ms
+2025-10-16 11:58:12	INFO	core/connection.go:104   	closing connection uid :100001
+2025-10-16 12:00:55	INFO	server/server.go:64      	shutdown signal received:interrupt
+2025-10-16 12:00:55	INFO	server/server.go:74      	cleaup
+2025-10-16 12:00:55	INFO	cache/redis.go:60        	Redis[db0] Closed
+2025-10-16 12:00:55	INFO	cache/redis.go:60        	Redis[db1] Closed
+2025-10-16 12:00:55	INFO	cache/redis.go:60        	Redis[db2] Closed
+2025-10-16 12:00:55	INFO	cache/redis.go:60        	Redis[db8] Closed
+2025-10-16 12:00:55	INFO	server/server.go:99      	=========================================================================
+2025-10-16 12:00:55	INFO	server/server.go:100     	 GAME EXITED | ID: FortuneCat | TIME: 2025-10-16 12:00:55
+2025-10-16 12:00:55	INFO	server/server.go:101     	=========================================================================

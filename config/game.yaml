@@ -1,0 +1,9 @@
+game:
+  game_id: 001
+  game_code: "S1001" # 游戏代码
+  game_name: "DojoMeow"    # 游戏名称
+  port: 8080          # 监听端口
+  room_max_users: 1 # 房间最大用户数
+  log_path: "logs/DojoMeow.log" #日志路径
+  router_name: "dm"
+  mode: "dev"
